@@ -72,7 +72,8 @@ crcmod = ["py.typed"]
 legacy_tox_ini = """
 [tox]
 min_version = 4.0
-env_list = py314t, py314, py313t, py313, py312, py311, py310, py39, type
+env_list = py315t, py315, py314t, py314, py313t, py313, py312, py311, py310, py39, type
+skip_missing_interpreters = true
 
 [testenv]
 deps = pytest
